@@ -1,6 +1,6 @@
 # QC DX Normi13 Module
 
-## Abstract
+## Summary
 This module analyses CR and DR images a Normi13 phantom; RF and XA images could be used as well. It is a rewritten version of the CR_Pehamed_Wellhofer module. Analysis comprises XRay Edges, Bar Pattern, Cu steps, Low contrast, Uniformity. 
 
 The results of the QC are strongly dependent on the acquisition protocol used.
@@ -9,10 +9,12 @@ The results of the QC are strongly dependent on the acquisition protocol used.
 Released.
 
 ## Dependencies
-### system
+### Packages (apt/yum)
+
 None
 
-### pip
+### Packages (pip)
+
 * pillow
 * numpy
 * pydicom
