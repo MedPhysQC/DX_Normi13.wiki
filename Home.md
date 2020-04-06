@@ -1,5 +1,7 @@
 # QC DX Normi13 Module
 
+![digi13](https://user-images.githubusercontent.com/5629047/78531648-1cf19800-77e6-11ea-890a-0d27132febea.jpg)
+
 ## Summary
 This module analyses CR and DR images a Normi13 phantom; RF and XA images could be used as well. It is a rewritten version of the CR_Pehamed_Wellhofer module. Analysis comprises XRay Edges, Bar Pattern, Cu steps, Low contrast, Uniformity. 
 
